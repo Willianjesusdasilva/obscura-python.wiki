@@ -1,6 +1,6 @@
 # Obscura Python SDK documentation
 
-Languages: [[Documentacao.pt-BR|Português do Brasil]] · English
+Languages: [[Português-do-Brasil|Português do Brasil]] · English
 
 `obscura-python` is a Python integration layer for the Rust Obscura browser. It
 reuses Playwright Python's API and objects and connects to Obscura through CDP.

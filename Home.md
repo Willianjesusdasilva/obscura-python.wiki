@@ -4,8 +4,8 @@ Biblioteca Python compatível com Playwright para o browser Obscura.
 
 ## Documentação
 
-- [[Documentacao.pt-BR|Português do Brasil]]
-- [[Documentation|English]]
+- [[Português-do-Brasil|Português do Brasil]]
+- [[English|English]]
 
 ## Links rápidos
 

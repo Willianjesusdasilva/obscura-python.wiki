@@ -1,6 +1,6 @@
 # Documentação do Obscura Python SDK
 
-Idiomas: Português do Brasil · [[Documentation|English]]
+Idiomas: Português do Brasil · [[English|English]]
 
 O `obscura-python` é uma camada Python para o navegador Obscura escrito em
 Rust. Ele reutiliza a API e os objetos do Playwright Python e se conecta ao
